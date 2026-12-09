@@ -1,20 +1,20 @@
 {
-  "name": "pytest_xvfb",
-  "package": "pytest-xvfb",
-  "version": "1.0.0",
-  "title": "مكتبة pytest_xvfb — مكتبة pytest_xvfb للغة APL للغة APL",
-  "description": "مكتبة pytest_xvfb للغة APL. كلمات عربية للغة APL تلف حزمة pytest_xvfb.",
-  "entry": "pytest_xvfb_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytest-xvfb"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytest_xvfb"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_xvfb"
+ "name": "pytest_xvfb",
+ "package": "pytest-xvfb",
+ "version": "1.0.0",
+ "title": "مكتبة pytest_xvfb للغة APL",
+ "description": "مكتبة pytest_xvfb للغة APL. كلمات عربية للغة APL تلف حزمة pytest_xvfb.",
+ "entry": "pytest_xvfb_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytest-xvfb"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytest_xvfb"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytest_xvfb"
 }
